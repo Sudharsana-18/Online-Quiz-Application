@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Online Quiz Application</h1>
+
+        <p>Test your knowledge and improve your skills!</p>
+
+        <button id="startBtn" onclick="startQuiz()">
+            Start Quiz
+        </button>
+
+        <div id="quizBox" style="display:none;">
+
+            <h2 id="question">Question appears here</h2>
+
+            <div id="options"></div>
+
+            <button id="nextBtn" onclick="nextQuestion()">
+                Next Question
+            </button>
+
+        </div>
+
+        <div id="resultBox" style="display:none;">
+            <h2>Quiz Completed!</h2>
+            <h3 id="score"></h3>
+            <button onclick="restartQuiz()">Try Again</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
